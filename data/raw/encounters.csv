@@ -1,0 +1,6 @@
+encounter_id,patient_id,facility_id,admission_type,admit_datetime,discharge_datetime,attending_provider_id,discharge_status,primary_procedure_cpt
+5001,1001,HOSP001,Emergency,2025-01-03 08:12:00,2025-01-06 15:45:00,9001,Discharged Home,83036
+5002,1002,HOSP002,Elective,2025-01-05 10:00:00,2025-01-06 09:30:00,9002,Discharged Home,99213
+5003,1003,HOSP001,Urgent,2025-01-07 13:20:00,,9003,Admitted,94640
+5004,1004,HOSP003,Emergency,2025-01-08 02:11:00,2025-01-10 18:00:00,9004,Transferred,92928
+5005,1001,HOSP001,Emergency,2025-02-01 07:30:00,2025-02-04 12:10:00,9001,Discharged Home,83036

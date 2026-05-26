@@ -1,0 +1,6 @@
+patient_id,first_name,last_name,date_of_birth,gender,primary_diagnosis_icd10,primary_diagnosis_desc,marital_status,ethnicity,region
+1001,James,Carter,1978-04-12,M,E11.9,Type 2 diabetes mellitus without complications,Married,White,Midwest
+1002,Angela,Lopez,1965-09-23,F,I10,Essential (primary) hypertension,Single,Hispanic,South
+1003,Robert,Kim,1989-11-01,M,J45.909,Unspecified asthma uncomplicated,Married,Asian,West
+1004,Lisa,Johnson,1970-06-30,F,I25.10,Atherosclerotic heart disease of native coronary artery,Divorced,Black,Northeast
+1005,Michael,Smith,1955-02-14,M,N18.3,Chronic kidney disease stage 3,Married,White,Midwest
