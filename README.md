@@ -1,17 +1,23 @@
-# Enterprise Repair Data Lakehouse
+# 🏥 Healthcare Data Lakehouse Platform
 
-This project simulates a modern enterprise data platform for a nationwide computer repair and inventory system.
+A modern, scalable data engineering project that simulates a healthcare analytics platform using a **medallion architecture (Bronze → Silver → Gold)**.
 
-## Goals
-- Build a cloud-style data pipeline using modern tools
-- Implement Bronze → Silver → Gold architecture
-- Demonstrate production-level data engineering patterns
+This project demonstrates real-world **data engineering workflows**, including ingestion pipelines, transformation layers, and analytics-ready data modeling — designed to mirror enterprise systems built with tools like **Databricks, Delta Lake, and cloud platforms (Azure/AWS)**.
 
-## Tech Stack
-- Python
-- PySpark (Databricks style)
-- Delta Lake (simulated locally initially)
+---
 
-## Current Progress
-✅ Repo initialized  
-✅ Data ingestion started  
+# 🎯 Project Goals
+
+- Build a production-style **data pipeline architecture**
+- Demonstrate **Bronze → Silver → Gold** layering
+- Simulate **real-world healthcare data workflows**
+- Prepare datasets for **analytics and AI/ML applications**
+- Showcase skills in:
+  - SQL
+  - Python
+  - Data modeling
+  - Pipeline orchestration
+
+---
+
+# 🏗️ Architecture Overview
